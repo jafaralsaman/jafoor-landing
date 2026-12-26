@@ -27,7 +27,7 @@ function Action({training=false}){
  return h(href?'a':'button',{...props,class:'action '+(training?'training':'portfolio')},
    icon(training?'study':'work',29),
    h('span',{class:'label'},training?'ابدأ رحلتك التعليمية':'لنعمل معاً',
-     h('small',null,training?(trainingUrl?'سجّل اهتمامك بالتدريب':'التسجيل قريباً'):'شاهد معرض الأعمال')),
+     h('small',null,training?(trainingUrl?'استفسر عن التدريب عبر واتساب':'التسجيل قريباً'):'شاهد معرض الأعمال')),
    icon('arrow',20,'exit'));
 }
 function Transport(){
